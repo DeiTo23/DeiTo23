@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="DeiTo23 animated green geometric developer profile">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4fff6"/><stop offset="1" stop-color="#e8f8ec"/></linearGradient>
+  <linearGradient id="green"><stop stop-color="#00ff70"/><stop offset=".5" stop-color="#16a34a"/><stop offset="1" stop-color="#a4ffb0"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H4" stroke="#16a34a" opacity=".08"/></pattern>
+  <clipPath id="left"><rect x="25" y="82" width="520" height="355" rx="18"/></clipPath>
+</defs>
+<rect x="8" y="8" width="1184" height="454" rx="24" fill="url(#bg)" stroke="#16a34a" stroke-width="3"/>
+<rect x="8" y="8" width="1184" height="454" rx="24" fill="url(#scan)"/>
+<path d="M8 68H1192" stroke="#16a34a" stroke-width="2"/>
+<circle cx="38" cy="38" r="8" fill="#ff5555"/><circle cx="64" cy="38" r="8" fill="#ffd34e"/><circle cx="90" cy="38" r="8" fill="#16a34a"/>
+<text x="120" y="46" fill="#087c32" font-family="monospace" font-size="25" font-weight="bold">github.com/DeiTo23</text>
+<text x="720" y="45" fill="#087c32" font-family="monospace" font-size="19">&lt; developer /&gt;  |  &lt; gamer /&gt;  |  &lt; basketball /&gt;</text>
+<rect x="20" y="80" width="535" height="365" rx="20" fill="#f8fff9" stroke="#16a34a" stroke-width="2"/>
+<g clip-path="url(#left)">
+  <circle cx="287" cy="258" r="165" fill="none" stroke="#8acb9c" opacity=".55"/>
+  <circle cx="287" cy="258" r="135" fill="none" stroke="#8acb9c" opacity=".4" stroke-dasharray="3 8"/>
+  <g stroke="#16a34a" stroke-width="1.3" fill="none" opacity=".8" filter="url(#glow)">
+    <g>
+      <path d="M287 110 L397 145 445 258 397 371 287 406 177 371 129 258 177 145Z"/>
+      <path d="M287 110L397 371 177 145 445 258 129 258 397 145 177 371 287 110"/>
+      <path d="M287 110L287 406M129 258L445 258M177 145L397 371M397 145L177 371"/>
+      <path d="M287 110L445 258L287 406L129 258Z"/>
+      <path d="M177 145L397 145L397 371L177 371Z"/>
+      <path d="M287 110L397 145L397 371L287 406L177 371L177 145Z"/>
+    </g>
+    <g opacity="0">
+      <path d="M287 92L325 190L430 150L355 245L445 325L330 315L287 420L244 315L129 325L219 245L144 150L249 190Z">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.42;.55" dur="12s" repeatCount="indefinite"/>
+      </path>
+      <path d="M287 92L445 325L129 325L287 92M144 150L430 150L287 420L144 150">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.42;.55" dur="12s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g opacity="0">
+      <path d="M287 100L340 135L410 135L445 205L445 310L390 380L287 410L184 380L129 310L129 205L164 135L234 135Z">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.42;.55;.82;1" dur="12s" repeatCount="indefinite"/>
+      </path>
+      <path d="M287 100L445 205L390 380L184 380L129 205L287 100M164 135L410 135L445 310L129 310L164 135">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.42;.55;.82;1" dur="12s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+  <g fill="#16a34a" filter="url(#glow)">
+    <circle cx="287" cy="110" r="4"><animate attributeName="cy" values="110;120;110" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="397" cy="145" r="3.5"><animate attributeName="cx" values="397;410;397" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="445" cy="258" r="4"><animate attributeName="cy" values="258;270;258" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="397" cy="371" r="3.5"/><circle cx="287" cy="406" r="4"/><circle cx="177" cy="371" r="3.5"/>
+    <circle cx="129" cy="258" r="4"><animate attributeName="cx" values="129;140;129" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="177" cy="145" r="3.5"/>
+  </g>
+  <g fill="#16a34a" opacity=".8">
+    <circle cx="80" cy="180" r="2"><animate attributeName="cy" values="180;350;180" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="480" cy="330" r="2"><animate attributeName="cy" values="330;160;330" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="250" cy="90" r="2"><animate attributeName="cx" values="250;330;250" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="350" cy="420" r="2"><animate attributeName="cx" values="350;220;350" dur="9s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#16a34a" font-family="monospace" font-size="13" opacity=".75">
+    <text x="45" y="115">&lt;/&gt;</text><text x="450" y="410">NODE_NET</text>
+  </g>
+</g>
+<path d="M575 82V445" stroke="#16a34a" opacity=".7"/>
+<text x="605" y="116" fill="#087c32" font-family="monospace" font-size="27">DeiTo23@github:~$ whoami</text>
+<rect x="605" y="136" width="190" height="42" rx="5" fill="#16a34a"/>
+<text x="620" y="166" fill="#ffffff" font-family="monospace" font-size="28" font-weight="bold">DeiTo23</text>
+<g font-family="monospace" font-size="20">
+  <g fill="#16a34a">
+    <text x="610" y="215">●  Name:</text><text x="610" y="254">&lt;/&gt; Role:</text><text x="610" y="293">◆  Studies:</text>
+    <text x="610" y="332">◆  Interests:</text><text x="610" y="371">★  Focus:</text><text x="610" y="410">⌖  Location:</text>
+  </g>
+  <g fill="#12351b" text-anchor="end">
+    <text x="1150" y="215">David Tejada</text><text x="1150" y="254">Developer / CS Student</text>
+    <text x="1150" y="293">Computación Científica</text><text x="1150" y="332">Games, Basketball, Tech</text>
+    <text x="1150" y="371">Python, Java, C++, JavaScript</text><text x="1150" y="410">Perú 🇵🇪</text>
+  </g>
+</g>
+<path d="M605 425H1150" stroke="#16a34a" stroke-width="1.5"/>
+<text x="605" y="450" fill="#087c32" font-family="monospace" font-size="18">&gt; Dream big, code more. _</text>
+<text x="1080" y="450" fill="#16a34a" font-family="monospace" font-size="20">♥ ♥ ♥</text>
+</svg>
