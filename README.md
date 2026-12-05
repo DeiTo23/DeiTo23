@@ -1,11 +1,12 @@
 <!-- ===== DEITO23 | GREEN GEOMETRIC PROFILE ===== -->
 
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/profile-cyberpunk.gif" alt="DavTo23 - Animated Cyberpunk Neon Profile">
-</div>
+
 <!-- Replace DeiTo23 below if your exact GitHub username is different. -->
 
 <picture>
+  <div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/profile-cyberpunk.gif" alt="DavTo23 - Animated Cyberpunk Neon Profile">
+  </div>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/light.svg">
   <img width="100%" alt="DeiTo23 - animated green geometric developer banner" src="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/light.svg">
