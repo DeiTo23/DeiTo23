@@ -2,7 +2,7 @@
 <!-- Replace DeiTo23 below if your exact GitHub username is different. -->
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/profile-cyberpunk.gif" alt="DavTo23 - Animated Cyberpunk Neon Profile">
+  <img width="100%" src="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/Collage animado de perfil cyberpunk neon.giff" alt="DavTo23 - Animated Cyberpunk Neon Profile">
 </div>
 
 <!-- ===== GITHUB STATS ===== -->
