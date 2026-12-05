@@ -1,16 +1,14 @@
-# 🟢 DAVTO23 | Developer
+# 🟢 DEITO23 | Developer
 
-<div align="center">
+\<div align="center">
 
-<img src="./github_verde_animado.gif" width="100%" alt="Animated Green Cyberpunk Profile">
+\<img src="./github_verde_animado.gif" width="100%" alt="Green Cyberpunk Animation">
 
-</div>
+\<h2>👨‍💻 David Tejada\</h2>
 
-<h2 align="center">👨‍💻 David Tejada</h2>
+`Scientific Computing Student` • `Developer` • `Gamer`
 
-<p align="center">
-  <code>Scientific Computing Student</code> • <code>Developer</code> • <code>Gamer</code>
-</p>
+\</div>
 
 ---
 
@@ -29,20 +27,25 @@
 
 ### ⚡ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,flask,git,github,vscode,nodejs&theme=dark" />
-</p>
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,html,css,flask,git,github,vscode,nodejs&theme=dark](https://skillicons.dev/icons?i=python,java,cpp,js,html,css,flask,git,github,vscode,nodejs\&theme=dark)"> \</p>
+
+---
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DavTo23&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavTo23&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000" />
-</p>
+\<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DavTo23&theme=chartreuse-dark&hide_border=true&background=000000" />
-</p>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=DeiTo23&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000](https://github-readme-stats.vercel.app/api?username=DeiTo23\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=000000)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DeiTo23&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000](https://github-readme-stats.vercel.app/api/top-langs/?username=DeiTo23\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=000000)" />
+
+\<br>
+
+\<img src="[https://streak-stats.demolab.com?user=DeiTo23&theme=chartreuse-dark&hide_border=true&background=000000](https://streak-stats.demolab.com?user=DeiTo23\&theme=chartreuse-dark\&hide_border=true\&background=000000)" />
+
+\</div>
+
+---
 
 ### 🟢 Currently
 
@@ -55,10 +58,10 @@
 
 ---
 
-<p align="center">
-  <code>Dream big, code more.</code>
-</p>
+\<div align="center">
 
-<p align="center">
-  🟢 🟢 🟢
-</p>
+`> Dream big, code more. _`
+
+🟢 🟢 🟢
+
+\</div>
