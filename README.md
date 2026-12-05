@@ -1,16 +1,9 @@
-<!-- ===== DEITO23 | GREEN GEOMETRIC PROFILE ===== -->
-
-
+<!-- ===== DEITO23 | CYBERPUNK NEON PROFILE ===== -->
 <!-- Replace DeiTo23 below if your exact GitHub username is different. -->
 
-<picture>
-  <div align="center">
+<div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/profile-cyberpunk.gif" alt="DavTo23 - Animated Cyberpunk Neon Profile">
-  </div>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/light.svg">
-  <img width="100%" alt="DeiTo23 - animated green geometric developer banner" src="https://raw.githubusercontent.com/DeiTo23/DeiTo23/main/light.svg">
-</picture>
+</div>
 
 <!-- ===== GITHUB STATS ===== -->
 
@@ -40,49 +33,3 @@
 
 ```bash
 DeiTo23@github:~$ whoami
-```
-
-- 🎓 Estudiante de **Computación Científica**.
-- 💻 Interesado en desarrollo de software y tecnología.
-- 🧠 Explorando programación, algoritmos y modelamiento matemático.
-- 🎮 Amante de los videojuegos.
-- 🏀 Basketball player.
-- 🚀 Siempre aprendiendo y construyendo nuevos proyectos.
-
-### ⚡ Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,flask,git,github,vscode,nodejs&theme=dark" alt="Technologies">
-</div>
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeiTo23/DeiTo23/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DeiTo23/DeiTo23/output/snake.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/DeiTo23/DeiTo23/output/snake.svg" alt="Contribution snake">
-  </picture>
-</div>
-
----
-
-### 🟢 Currently
-
-```text
-[+] Learning new technologies
-[+] Building projects
-[+] Improving programming skills
-[+] Exploring scientific computing
-[+] Creating new ideas
-```
-
-<div align="center">
-
-`> Dream big, code more. _`
-
-<img src="https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-39FF14?style=for-the-badge&labelColor=000000" alt="Always learning">
-
-</div>
